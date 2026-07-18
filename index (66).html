@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>EGO — Links & Resources</title>
+<meta name="description" content="Official links and resources by EGO">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+    :root {
+        --bg: #0D0D0D;
+        --bg-elevated: #141414;
+        --border: #262626;
+        --text-primary: #FAFAFA;
+        --text-secondary: #A3A3A3;
+        --accent: #3B82F6;
+        --accent-hover: #2563EB;
+        --radius: 12px;
+        --transition: 150ms cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    
+    body {
+        background: var(--bg);
+        min-height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: flex-start;
+        font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+        padding: 60px 20px;
+        color: var(--text-primary);
+        -webkit-font-smoothing: antialiased;
+    }
+
+    .wrapper {
+        width: 100%;
+        max-width: 640px;
+        animation: fadeIn 400ms var(--transition);
+    }
+    @keyframes fadeIn {
+        from { opacity: 0; transform: translateY(8px); }
+        to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* HEADER */
+    header {
+        text-align: center;
+        margin-bottom: 48px;
+    }
+
+    .avatar { 
+        width: 88px; 
+        height: 88px; 
+        border-radius: 50%; 
+        object-fit: cover;
+        border: 1px solid var(--border);
+        margin-bottom: 20px;
+    }
+
+    h1 {
+        font-size: 2rem;
+        font-weight: 700;
+        letter-spacing: -0.02em;
+        color: var(--text-primary);
+        margin-bottom: 8px;
+    }
+
+    .bio {
+        font-size: 0.95rem;
+        color: var(--text-secondary);
+        font-weight: 400;
+        line-height: 1.6;
+        max-width: 400px;
+        margin: 0 auto;
+    }
+
+    /* SECTION */
+    .section-title {
+        font-size: 0.75rem;
+        font-weight: 600;
+        text-transform: uppercase;
+        letter-spacing: 0.1em;
+        color: var(--text-secondary);
+        margin-bottom: 16px;
+        padding-left: 4px;
+    }
+
+    /* LINKS */
+    .link-list {
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+        margin-bottom: 40px;
+    }
+
+    .link {
+        background: var(--bg-elevated);
+        color: var(--text-primary);
+        padding: 18px 20px;
+        border: 1px solid var(--border);
+        border-radius: var(--radius);
+        font-size: 15px;
+        font-weight: 500;
+        text-decoration: none;
+        transition: all var(--transition);
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+    }
+    .link:hover {
+        background: #1a1a1a;
+        border-color: #333;
+        transform: translateY(-1px);
+    }
+    .link:active { transform: translateY(0); }
+
+    .link-icon {
+        width: 16px;
+        height: 16px;
+        opacity: 0.5;
+        transition: opacity var(--transition);
+    }
+    .link:hover .link-icon { opacity: 1; }
+
+    /* SOCIAL */
+    .social-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 12px;
+    }
+    .social-link {
+        background: var(--bg-elevated);
+        color: var(--text-secondary);
+        padding: 14px;
+        border: 1px solid var(--border);
+        border-radius: var(--radius);
+        font-size: 14px;
+        font-weight: 500;
+        text-decoration: none;
+        text-align: center;
+        transition: all var(--transition);
+    }
+    .social-link:hover {
+        color: var(--text-primary);
+        border-color: var(--accent);
+        background: #1a1a1a;
+    }
+
+    footer {
+        text-align: center;
+        margin-top: 60px;
+        font-size: 13px;
+        color: var(--text-secondary);
+    }
+
+    /* RESPONSIVE */
+    @media (max-width: 640px) {
+        body { padding: 40px 16px; }
+        h1 { font-size: 1.75rem; }
+        .social-grid { grid-template-columns: 1fr; }
+    }
+</style>
+</head>
+<body>
+
+<div class="wrapper">
+    <header>
+        <img src="https://github.com/10521700-glitch/ego-pageOriginal/blob/main/foto.jpg?raw=true" alt="EGO" class="avatar">
+        <h1>EGO</h1>
+        <p class="bio">Developer, modder y creador de herramientas. Construyendo cosas para la comunidad.</p>
+    </header>
+
+    <main>
+        <h2 class="section-title">Projects</h2>
+        <div class="link-list">
+          <a href="https://github.com/GalacticClient/Galactic-Client" class="link" target="_blank" rel="noopener noreferrer">
+            Galactic Client
+            <svg class="link-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
+          </a>
+          <a href="https://modernclient.online/" class="link" target="_blank" rel="noopener noreferrer">
+            Modern Client
+            <svg class="link-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
+          </a>
+          <a href="https://free-quiz.varios.store/books?level=2" class="link" target="_blank" rel="noopener noreferrer">
+            Free Quiz
+            <svg class="link-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
+          </a>
+          <a href="chrome://new-tab-page" class="link" target="_blank" rel="noopener noreferrer">
+            New Tab
+            <svg class="link-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
+          </a>
+        </div>
+
+        <h2 class="section-title">Social</h2>
+        <div class="social-grid">
+          <a href="https://www.instagram.com/alezxmc/" class="social-link" target="_blank" rel="noopener noreferrer">Instagram</a>
+          <a href="https://www.tiktok.com/@alexcph8888" class="social-link" target="_blank" rel="noopener noreferrer">TikTok</a>
+          <a href="https://discord.com/users/1481425261487456437" class="social-link" target="_blank" rel="noopener noreferrer">Discord</a>
+        </div>
+    </main>
+
+    <footer>
+        © 2026 EGO. Built with clean code.
+    </footer>
+</div>
+
+</body>
+</html>
